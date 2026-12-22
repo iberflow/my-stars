@@ -6,10 +6,10 @@
 ## Contents
 
 - [ActionScript](#actionscript)
+- [Assembly](#assembly)
 - [Awk](#awk)
 - [C](#c)
 - [C++](#c++)
-- [COBOL](#cobol)
 - [CSS](#css)
 - [Clojure](#clojure)
 - [Crystal](#crystal)
@@ -56,6 +56,10 @@
 
 - [zfoley/PhysicsCannonGameSource](https://github.com/zfoley/PhysicsCannonGameSource) - Full game source of Box2D v 2.1a Physics Cannon game
 
+## Assembly 
+
+- [dlidstrom/NeuralNetworkInAllLangs](https://github.com/dlidstrom/NeuralNetworkInAllLangs) - Vanilla neural network implemented in all major languages
+
 ## Awk 
 
 - [perusio/php-ini-cleanup](https://github.com/perusio/php-ini-cleanup) - A script that cleans up the php.ini file with security in mind
@@ -99,10 +103,6 @@
 - [sciter-sdk/go-sciter](https://github.com/sciter-sdk/go-sciter) - Golang bindings of Sciter: the Embeddable HTML/CSS/script engine for modern UI development
 - [eclipse-upm/upm](https://github.com/eclipse-upm/upm) - UPM is a high level repository that provides software drivers for a wide variety of commonly used sensors and actuators. These software drivers interact with the underlying hardware platform through c
 - [uNetworking/uWebSockets](https://github.com/uNetworking/uWebSockets) - Simple, secure & standards compliant web server for the most demanding of applications
-
-## COBOL 
-
-- [dlidstrom/NeuralNetworkInAllLangs](https://github.com/dlidstrom/NeuralNetworkInAllLangs) - Vanilla neural network implemented in all major languages
 
 ## CSS 
 
